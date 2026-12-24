@@ -1,0 +1,8 @@
+services:
+  rigat-cloud:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      RIGAT_TOKEN: "${RIGAT_TOKEN:-change-me-in-production}"

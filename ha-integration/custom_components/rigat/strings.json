@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Limen Rigat",
+        "data": {
+          "host": "Host / IP address",
+          "port": "Port"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "Discovered Limen Rigat",
+        "description": "Add {name} to Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach Rigat at the specified address."
+    },
+    "abort": {
+      "already_configured": "This Rigat controller is already configured."
+    }
+  }
+}
